@@ -1,0 +1,52 @@
+[
+  {
+    "amount": 28,
+    "category": "Food",
+    "description": "coffee and croissant"
+  },
+  {
+    "amount": 95,
+    "category": "Food",
+    "description": "sushi lunch with friends"
+  },
+  {
+    "amount": 280,
+    "category": "Transport",
+    "description": "gas fill-up for car"
+  },
+  {
+    "amount": 110,
+    "category": "Bills",
+    "description": "internet bill"
+  },
+  {
+    "amount": 6,
+    "category": "Transport",
+    "description": "bus ride"
+  },
+  {
+    "amount": 6,
+    "category": "Transport",
+    "description": "bus ride"
+  },
+  {
+    "amount": 90,
+    "category": "Entertainment",
+    "description": "cinema tickets for two"
+  },
+  {
+    "amount": 35,
+    "category": "Food",
+    "description": "popcorn at cinema"
+  },
+  {
+    "amount": 450,
+    "category": "Shopping",
+    "description": "headphones"
+  },
+  {
+    "amount": 310,
+    "category": "Food",
+    "description": "groceries"
+  }
+]
