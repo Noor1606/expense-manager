@@ -1,3 +1,4 @@
+import json                          
 import os 
 from dotenv import load_dotenv
 from groq import Groq
@@ -22,4 +23,11 @@ for each expenses return :
         messages=[{"role":"user","content":prompt}],
 
     )
-    print(response.choices[0].message.content)
+    answer = response.choices[0].message.content
+
+expenses = json.loads(answer)        # 👈 loads
+
+print(type(expenses))
+
+for expense in expenses:             # 👈 expenses
+    print(expense)
